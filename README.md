@@ -1,6 +1,6 @@
 # REHEARSE: Experiential Rehearsal for Verbal Confidence Calibration
 
-Code release for the EACL 2026 Findings paper
+Code release for the EACL 2027 Findings paper
 *"REHEARSE: Experiential Rehearsal for Verbal Confidence Calibration in Large Language Models"*.
 
 REHEARSE is a training-free calibration method: the model plays a credence-calibration
@@ -137,10 +137,10 @@ MIT (see `LICENSE`).
 If you use REHEARSE, please cite:
 
 ```bibtex
-@inproceedings{fang2026rehearse,
+@inproceedings{fang2027rehearse,
   title     = {REHEARSE: Experiential Rehearsal for Verbal Confidence Calibration in Large Language Models},
   author    = {Fang, Ke and Zhao, Tianyi and Wang, Qianwen and Cheng, Lu},
-  booktitle = {Findings of the Association for Computational Linguistics: EACL 2026},
-  year      = {2026},
+  booktitle = {Findings of the Association for Computational Linguistics: EACL 2027},
+  year      = {2027},
 }
 ```
